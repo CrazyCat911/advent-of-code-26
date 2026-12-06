@@ -1,4 +1,4 @@
-with open('2.txt', 'r') as f:
+with open("2.txt", "r") as f:
     raw_input = f.read()
 
 input_formatted: list[int] = []

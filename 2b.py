@@ -1,4 +1,4 @@
-with open('2.txt', 'r') as f:
+with open("2.txt", "r") as f:
     raw_input = f.read()
 
 input_formatted: list[int] = []
@@ -21,8 +21,7 @@ for v in raw_input:
             raise ValueError("Character other than roygbv found")
     input_formatted.append(map_to)
 
-input_sorted = sorted(
-    input_formatted, key=lambda v: 6 if v == 0 else v, reverse=True)
+input_sorted = sorted(input_formatted, key=lambda v: 6 if v == 0 else v, reverse=True)
 
 total_distance = 0
 current_location = 0

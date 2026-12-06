@@ -4,7 +4,7 @@ def try_size(size: int, barcode: str) -> bool:
     for i, colour in enumerate(barcode):
         index = i % size
 
-        if colour == '?':
+        if colour == "?":
             continue
         if colour_list[index] == None:
             colour_list[index] = colour
@@ -14,7 +14,7 @@ def try_size(size: int, barcode: str) -> bool:
     return True
 
 
-with open('4.txt', 'r') as f:
+with open("4.txt", "r") as f:
     raw_input = f.read()
 
 barcodes = raw_input.splitlines()

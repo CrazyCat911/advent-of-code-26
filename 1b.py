@@ -1,6 +1,6 @@
 from functools import reduce
 
-with open('1.txt', 'r') as f:
+with open("1.txt", "r") as f:
     raw_input = f.read()
 
 input_formatted = [int(v) for v in raw_input.splitlines()]
@@ -11,7 +11,8 @@ for id in input_formatted:
     id_frequencies[id] = id_frequencies.get(id, 0) + 1
 
 id_frequencies_sorted = sorted(
-    id_frequencies.items(), key=lambda item: item[1], reverse=False)
+    id_frequencies.items(), key=lambda item: item[1], reverse=False
+)
 
 top_three = []
 
